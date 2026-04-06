@@ -1,0 +1,23 @@
+# Virtual environment — never commit this
+venv/
+
+# Environment variables — contains secrets
+.env
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# macOS system files
+.DS_Store
+
+# Locust results
+locust_results/
+*.csv
+*.html
+
+# Editor folders
+.vscode/
+.idea/
